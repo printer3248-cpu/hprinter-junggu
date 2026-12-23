@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://junggu.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:acc1a1bfdfacfcc2dd51683cac8adc51f58e99789b9d47d6e5b31fce05c56061:+ycxTMckyLE/oPolAslP4Q==
